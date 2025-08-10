@@ -153,7 +153,7 @@ const validateFieldValue = (field: any, value: any): string[] => {
   return errors;
 };
 
-const calculateDerivedValue = (derivedField: any, formData: FormData, allFields: any[]): any => {
+const calculateDerivedValue = (derivedField: any, formData: FormData, _fields: unknown): any => {
   const { derivedConfig } = derivedField;
   if (!derivedConfig) return undefined;
   

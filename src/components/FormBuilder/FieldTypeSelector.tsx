@@ -1,4 +1,3 @@
-/* eslint-disable @typescript-eslint/no-unused-vars */
 import React from 'react';
 import Grid from '@mui/material/GridLegacy';
 import {
@@ -6,7 +5,6 @@ import {
   CardContent,
   Typography,
   Box,
-  useTheme,
   alpha,
 } from '@mui/material';
 import {
@@ -81,7 +79,6 @@ const fieldTypes: Array<{
 ];
 
 const FieldTypeSelector: React.FC = () => {
-  const theme = useTheme();
   const dispatch = useAppDispatch();
 
   const handleFieldTypeSelect = (fieldType: FormField['type']) => {

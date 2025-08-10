@@ -1,4 +1,3 @@
-/* eslint-disable @typescript-eslint/no-unused-vars */
 import React from 'react';
 import Grid from '@mui/material/GridLegacy';
 import {
@@ -9,7 +8,6 @@ import {
   CardContent,
   useTheme,
   alpha,
-  Container,
 } from '@mui/material';
 import {
   Add as AddIcon,

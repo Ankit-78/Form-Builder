@@ -1,4 +1,3 @@
-/* eslint-disable @typescript-eslint/no-unused-vars */
 import React, { useState } from 'react';
 import {
   Box,
@@ -21,18 +20,12 @@ import {
   DialogActions,
   useTheme,
   alpha,
-  Accordion,
-  AccordionSummary,
-  AccordionDetails,
   List,
   ListItem,
-  ListItemText,
-  ListItemSecondaryAction,
 } from '@mui/material';
 import {
   Add as AddIcon,
   Delete as DeleteIcon,
-  ExpandMore as ExpandMoreIcon,
   Functions as FunctionsIcon,
 } from '@mui/icons-material';
 import { type DerivedFieldConfig, type FieldOption, type FormField, type ValidationRule } from '../../types/form';
@@ -192,7 +185,7 @@ const FieldEditor: React.FC<FieldEditorProps> = ({ field }) => {
             </Box>
             
             <List>
-              {field.options?.map((option, index) => (
+              {field.options?.map((option) => (
                 <ListItem key={option.id} sx={{ px: 0 }}>
                   <Box sx={{ display: 'flex', gap: 2, width: '100%' }}>
                     <TextField

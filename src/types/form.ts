@@ -22,7 +22,6 @@ export interface FormField {
   type: 'text' | 'number' | 'textarea' | 'select' | 'radio' | 'checkbox' | 'date';
   label: string;
   required: boolean;
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   defaultValue?: any;
   validationRules: ValidationRule[];
   options?: FieldOption[]; // For select, radio
